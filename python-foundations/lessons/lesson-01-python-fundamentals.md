@@ -1,4 +1,3 @@
-
 # Lesson 01 — Python Fundamentals
 
 ## 1. Learning Objectives
