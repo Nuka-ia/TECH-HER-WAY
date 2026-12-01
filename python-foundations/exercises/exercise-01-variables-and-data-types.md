@@ -1,4 +1,3 @@
-
 # Exercise 01 — Variables and Data Types
 
 ## Learning Objective
