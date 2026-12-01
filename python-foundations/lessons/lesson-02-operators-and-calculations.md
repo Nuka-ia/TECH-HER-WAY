@@ -1,4 +1,3 @@
-
 # Lesson 02 — Operators and Business Calculations
 
 ## 1. Learning Objectives
