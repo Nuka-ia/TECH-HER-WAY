@@ -38,6 +38,7 @@ Alex
 <class 'bool'>
 
 retenir :
+
 - Une variable stocke une valeur.
 - = permet d'affecter une valeur à une variable.
 - type() permet d'identifier le type de donnée.
