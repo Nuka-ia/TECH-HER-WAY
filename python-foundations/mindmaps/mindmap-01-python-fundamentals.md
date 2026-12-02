@@ -1,22 +1,24 @@
-             PYTHON FUNDAMENTALS
-                      |
-        +-------------+-------------+
-        |             |             |
-     VARIABLES      DATA TYPES     OUTPUT
-        |             |             |
-   name = "Alex"    str → text     print()
-   age = 31         int → integer
-   revenue=2500.5   float → decimal
-   is_active=True  bool → True/False
-        |             |
-   ASSIGNMENT      type()
-        |
-   variable = value
-        |
-   REASSIGNMENT
-        |
-   employees = 5
-   employees = 10
+```text
+PYTHON FUNDAMENTALS
+          |
++---------+-----------+
+|         |           |
+VARIABLES DATA TYPES  OUTPUT
+|         |           |
+name      str         print()
+age       int
+revenue   float
+is_active bool
+          |
+      ASSIGNMENT
+          |
+      variable = value
+          |
+      REASSIGNMENT
+          |
+      employees = 5
+      employees = 10
+```
 
 Exemple Python :
 
@@ -37,6 +39,7 @@ print(type(revenue))
 print(type(is_active))
 
 Résultat attendu :
+
 
 Alex
 31
